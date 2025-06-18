@@ -1,8 +1,8 @@
-### # Welcome to the Revenant wiki!
+# Welcome to the Revenant wiki!
 
-## ## **What is your character's name?**
+**What is your character's name?**
 
-# **Daphne of Northerncroft**
+**Daphne of Northerncroft**
 
 “My name is… Daphne. I remember that much clearly. It was given to me by her—by Chloe.”
 
@@ -27,8 +27,10 @@ Among those who whisper of forgotten bloodlines and cursed estates, she is also 
 
 “The Marionette Bride” – for the ceremonial gown she still wears.
 
-“The Porcelain Revenant” – for her uncanny grace and quiet wrath.
+**“The Porcelain Revenant” – for her uncanny grace and quiet wrath.**
 
 “Lady of the Hollow Locket” – among those who’ve seen her relic and lived.
 
 She does not claim these titles for herself, but they follow her like the creak of puppet strings in an empty theatre.
+
+
