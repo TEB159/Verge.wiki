@@ -257,50 +257,87 @@ Answer: Pride
 Verge believes he is the only one willing to uncover the truths others fear. His intellect and convictions are his greatest strengths—but also his blind spots. His pride can make him reckless, dismissive, and dangerously overconfident.
 
 Question: What apocalypse would your character most likely cause: War, Famine, Pestilence or Death?
-Answer:
+Answer: Question: What apocalypse would your character most likely cause: War, Famine, Pestilence or Death?
+Answer: Pestilence
+If Verge ever fell to his obsessions—if he pushed an experiment too far or opened something sealed for good reason—he would unleash an alchemical plague, not out of cruelty, but in the name of “progress.” A virulent byproduct of curiosity that spiraled beyond intention.
 
 The Body | Biological Appearance.
 
 Question: What does your character look like?
-Answer: 
+Answer: Verge appears wiry and weathered, with the eerie stillness of someone who has lived too long in shadow and silence. His clothing is functional but stained with scorches, ink, and chemical residue. His eyes scan everything like a crime scene.
+
 Question: Gender?
-Answer:
+Answer: Male
+
 Question: Height?
-Answer:
+Answer: 6'1" (185 cm)
+
 Question: Weight?
-Answer:
+Answer: 150 lbs (68 kg)
+
 Question: Skin colour?
-Answer:
+Answer: Pale ash-grey with faint lavender undertones—typical of many ancient elves who have spent centuries underground or in arcane study.
+
 Question: Eye colour?
-Answer:
+Answer: Bronze-gold, slightly reflective like molten metal—an alchemical side effect.
+
 Question: Hair colour?
-Answer:
+Answer: Deep black with strands of silver near the temples (possibly chemical bleaching or stress-induced)
+
 Question: Hair length?
-Answer:
+Answer: Shoulder-length
+
 Question: Hairstyle?
-Answer:
+Answer: Pulled back loosely with copper wire or twine; often fraying and wild when he's deep in research or combat. Never quite “kept.”
+
 Question: Physique and body shape?
-Answer:
+Answer: Lithe and angular—classic elven elegance, but more gaunt. Long-fingered hands stained by ink, burns, and powder. His back is often hunched from long hours spent over books, bodies, or blueprints.
+
 Question: What additional attributes would be noticed upon meeting the character?
-Answer:
+Answer: The smell of sulfur, burnt wood, and old parchment lingers on him.
+
+He often mutters observations under his breath.
+His gaze is uncomfortably analytical—like he’s trying to disassemble your soul layer by layer.
+He wears protective alchemical goggles on his brow, often pulled down during combat or analysis.
+A faint blue rune glows intermittently on the back of his neck—an abandoned magical ward that never fully deactivated.
+
 Question: How do they Speak?
-Answer:
+Answer: Measured, articulate, and slightly too formal. His tone is flat when focused, but sharpens with intensity when speaking about things he loves—or despises. He pauses often, mid-sentence, to rephrase more precisely.
+
 Question: What are their Mannerisms?
-Answer:
+Answer: Constantly taps fingers in rhythmic patterns when thinking.
+Tilts his head when someone lies to him.
+Writes notes during or immediately after conversations—sometimes during fights.
+Rarely blinks when listening.
+
 Question: Does your character have any distinguishing marks?
-Answer:
+Answer: His left forearm is visibly scarred with a burn in the shape of a chemical sigil.
+He has a gold tooth, deliberately etched with a micro-inscription of the Elven word for “remember.”
+
 Question: Do they have birthmarks?
-Answer:
+Answer: Yes—a faded spiral pattern behind his right ear, said to be a “mark of stormed minds” in old elven folklore.
+
 Question: Do they have Scars?
-Answer:
+Answer: Yes, several:
+A jagged alchemical burn across the left side of his ribs.
+A thin incision scar over his right temple (self-inflicted during a memory-sealing ritual gone wrong).
+Countless fine scars on his fingers from tools and traps.
+
 Question: Do they have Deformities?
-Answer:
+Answer: A slight limp in his left leg—an old injury from a collapsing ruin that never fully healed due to magical backlash during healing.
+
 Question: Is your character attractive?
-Answer:
+Answer: In an unsettling way, yes. Verge has a strange charisma—intense, hypnotic, like a fire you’re drawn to even though it may burn you. He’s not conventionally handsome, but compelling. Think "gothic academia meets arcane burnout."
+
 Question: Whatever is applicable: Cock Size? Breast Size? Cock Size = 2d6 for inches. 1d10 for decimal place. If you roll 7 and 5, you get a 7.5-inch dick.
-Answer:
+Answer: 8.5 inches — befitting an elf with an eye for precise measurements, even in less-than-academic pursuits. Verge keeps such matters private and only reveals this side of himself with rare trust—or reckless abandon.
+
 Question: Any aspects of your character that are unusual?
-Answer:
+Answer: 
+His blood is faintly iridescent due to prolonged exposure to reactive alchemical compounds.
+His dreams occasionally “leak” into reality—harmless illusions manifest during his sleep.
+His pulse sometimes vanishes entirely when examined—likely due to residual magical interference.
+
 Weapons.
 
 Question: What kind of weapons does your character fight with?
@@ -389,7 +426,33 @@ Question: Do they partake in Drugs?
 Answer:
 Alignment Scale.
 
-Question: What is your character's alignment scale?
+Question: Equipment.
+
+Question: Does your character have a backpack?
+Answer:
+Question: What does your character's backpack look like?
+Answer:
+Question: Does your character have a bag of holding?
+Answer:
+Question: What does your character's bag of holding look like?
+Answer:
+Food and Drink.
+
+Question: What does your character like to eat?
+Answer:
+Question: What does your character not like to eat?
+Answer:
+Question: What does your character like to drink?
+Answer:
+Question: What does your character not like to drink?
+Answer:
+Question: Does your character cook?
+Answer:
+Question: Does your character drink alcohol? If so, how heavily?
+Answer:
+Question: Do they partake in Drugs?
+Answer:
+What is your character's alignment scale?
 Answer:
 
 Go to this page to find out your alignment scale.
