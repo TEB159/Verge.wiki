@@ -341,37 +341,60 @@ His pulse sometimes vanishes entirely when examined—likely due to residual mag
 Weapons.
 
 Question: What kind of weapons does your character fight with?
-Answer:
+Answer: Verge prefers precise, versatile, and often experimental weapons over brute-force arms.
+An assortment of bombs, fireworks and versatile vials
+
 Question: What does your character's weapon look like?
-Answer:
+Answer: his bombs are handcrafted: cracked glass orbs bound in copper wire, filled with volatile liquid that shimmer like oil in moonlight. each one uniquely marked- coded for function
+
 Question: Who made your character's weapon?
-Answer:
+Answer: Verge made all his weapons himself, over years of careful crafting, failed experiments, and dangerous field tests. He believes true mastery comes only from making your own instruments of chaos
+
 Question: Who added the runes to your character's weapons?
-Answer:
+Answer: The runes were added with assistance from a half-mad dwarven rune-smith named Dromi Emberbite, whom Verge saved from a collapsing mine. In return, Dromi etched volatile, borderline-illegal runes into Verge’s blade and crossbow—designed to amplify fire-based reactions under stress.
+
 Question: Who trained your character in using weapons?
-Answer:
+Answer: Verge trained under the tutelage of his mentor Cyrene Vael'thalis, who taught him combat theory based on enemy psychology and weak-point analysis. He later refined his skills through trial by survival—in ancient ruins, lawless towns, and chemical duels. His fighting style is not elegant—it’s precise, unpredictable, and calculated for maximum disruption.
+
 Question: Does your character like using weapons?
-Answer:
+Answer: Not in the traditional sense. Verge doesn’t thrill in bloodshed—but he loves the art of applied force, especially when it involves precision, control, and alchemical ingenuity. Weapons are just extensions of his hypotheses—problems waiting to be tested in real time.
+
 Armour.
 
 Question: What kind of armour does your character wear?
+Answer: Verge wears custom alchemical light armor, a mix of treated leather, alchemically reinforced cloth, and hidden plating designed for flexibility, stealth, and blast protection. Mechanically, it's equivalent to studded leather or explorer’s clothing with runes and armor modifications.
+
+Question: What does your character's armour look like?
+Answer: His armor resembles a heavily reinforced long coat with multiple high-collar layers, deep pockets, and buckled straps. It's stained with chemical burns and reinforced at key points with darkened metal scales hidden beneath the fabric. Alchemical symbols are stitched into the seams in nearly invisible ink—reactive only under heat or magic. It carries a faint metallic sheen under moonlight, and always smells faintly of ozone, sulfur, and singed cloth.
+
+Question: Who made your character's armour?
+Answer: Question: What kind of armour does your character wear?
 Answer:
+Verge wears custom alchemical light armor, a mix of treated leather, alchemically reinforced cloth, and hidden plating designed for flexibility, stealth, and blast protection. Mechanically, it's equivalent to studded leather or explorer’s clothing with runes and armor modifications.
+
 Question: What does your character's armour look like?
 Answer:
+His armor resembles a heavily reinforced long coat with multiple high-collar layers, deep pockets, and buckled straps. It's stained with chemical burns and reinforced at key points with darkened metal scales hidden beneath the fabric. Alchemical symbols are stitched into the seams in nearly invisible ink—reactive only under heat or magic.
+It carries a faint metallic sheen under moonlight, and always smells faintly of ozone, sulfur, and singed cloth.
+
 Question: Who made your character's armour?
-Answer:
+Answer: Verge designed and crafted the armor himself, combining traditional elven tailoring techniques with chemical-resistant materials. Some parts were salvaged from older, ruined armor—repurposed for function over beauty.
+
 Question: Who added the runes to your character's armour?
-Answer:
+Answer: The runes were inscribed by Dromi Emberbite, the same dwarven rune-smith who worked on Verge’s weapons. Dromi used volatile rune-silver, making the armor semi-reactive—it slightly hardens upon sudden pressure (like explosions or backstabs), then relaxes.
+
 Question: Who trained your character in wearing armour?
-Answer:
+Answer: Verge trained himself. He studied body mechanics, watched how fighters moved, and tested armor configurations through combat trial and chemical stress-testing. His focus was always on movement, breathability, and being able to roll out of a fireball blast.
+
 Question: Does your character like wearing armour?
-Answer:
+Answer: Yes. Verge is most comfortable in his armor—it’s his second skin, built by his own hand, laced with hidden defenses and tools. He doesn’t wear it for war, but for preparedness. To Verge, armor is part of the investigation—it protects him from the world’s answers.
+
 Magic
 
 Question: What kind of magic does your character use?
-Answer:
+Answer: None
 Question: Does your character like magic?
-Answer:
+Answer: yes and no.
 Question: Is your character magical?
 Answer:
 Question: How is your character magical?
