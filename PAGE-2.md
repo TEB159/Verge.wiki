@@ -1,30 +1,41 @@
 Core.
 
 Question: What is your character's name?
-Answer:
+Answer: Verge Thalorin
+
 Question: What does your character's first name mean?
-Answer:
+Answer: Verge symbolizes the boundary between logic and chaos—fitting for someone who walks the line between calculated investigation and explosive experimentation. It also evokes the idea of being on the “verge” of discovery or danger, reflecting his volatile blend of intellect and risk.
+
 Question: What does your character's last name mean?
-Answer:
+Answer: Thalorin is an old Elven name, loosely meaning “he who peers through the smoke” or “mind that dances with fire.” It reflects a family lineage steeped in experimentation, magical combustion, and alchemical research
+
 Question: Does your character have a title? For example, "Arthur, the Dragon knight of Camelot!"
-Answer:
+Answer: Yes. He is often referred to as “The Ember Scholar”—a name earned from his dangerous work with volatile compounds and his near-obsessive pursuit of arcane fire and forgotten chemical lore.
+
 Age.
 
 For help on days, months and years of the world, click the following link = [PW~Golarion-Lore-The-Spoiler-Free-Version.md](https://github.com/LewisIsWorking/PathWarsWiki/blob/master/Writerside/topics/Info/PW~Golarion-Lore-The-Spoiler-Free-Version.md).
+
 Question: How old is your character?
-Answer:
+Answer: 120 years old
+
 Question: What year was your character born?
-Answer:
+Answer: 4590 AR
+
 Question: What day is your character's birthday?
-Answer:
+Answer: 8th of Neth (Golarion’s equivalent to November). This month aligns with themes of darkness, endings, and mystery—fitting for an ancient elf wrapped in secrets, scars, and strange science.
+
 Question: At what age did the character become an adventurer?
-Answer:
+Answer: 118 years old — Verge began adventuring just two years before the campaign start, after a devastating experiment pushed him to take his investigations into the wider world, chasing forbidden alchemical secrets and unfinished business.
+
 Class #1.
 
 Question: What is your character's class?
-Answer:
+Answer: Investigator
+
 Question: Does your character enjoy their class?
-Answer:
+Answer: Yes, Verge takes deep pride in the Investigator’s path. He thrives on the challenge of solving problems that others deem impossible. For him, every riddle is a ritual, every clue a sacred truth buried in the chaos of the world.
+
 Question: How did your character become their class?
 Answer:
 Question: Who trained your character in their class?
