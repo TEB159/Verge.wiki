@@ -392,35 +392,49 @@ Answer: Yes. Verge is most comfortable in his armor—it’s his second skin, bu
 Magic
 
 Question: What kind of magic does your character use?
-Answer: None
+Answer: None. Verge is entirely non-magical—he relies on alchemy, logic, and science. He considers magic unreliable and unprovable in the way that chemistry and observation are.
+
 Question: Does your character like magic?
-Answer: yes and no.
+Answer: Verge respects the power of magic, but doesn’t like it. He distrusts how it circumvents natural law. To him, magic is a tool for the lazy or the desperate—a dangerous shortcut that too often sacrifices understanding for power.
+
 Question: Is your character magical?
-Answer:
+Answer: No. Not innately, not by class, and not by choice. He’s deliberately avoided magical training, focusing instead on alchemical precision, mechanical tools, and forensic knowledge.
+
 Question: How is your character magical?
-Answer:
+Answer: Question: What kind of magic does your character use?
+Answer: None. Verge is entirely non-magical—he relies on alchemy, logic, and science. He considers magic unreliable and unprovable in the way that chemistry and observation are.
+
+Question: Does your character like magic?
+Answer: Verge respects the power of magic, but doesn’t like it. He distrusts how it circumvents natural law. To him, magic is a tool for the lazy or the desperate—a dangerous shortcut that too often sacrifices understanding for power.
+
+Question: Is your character magical?
+Answer: No. Not innately, not by class, and not by choice. He’s deliberately avoided magical training, focusing instead on alchemical precision, mechanical tools, and forensic knowledge.
+
+Question: How is your character magical?
+Answer: N/A — Verge is non-magical, but he’s affected by magical fallout. His prolonged exposure to magical zones, cursed ruins, and unstable reagents has left traces of residual arcane effects in his biology—glowing eyes, suppressed heartbeat, and a rune scar. These are not sources of magic—just scars left behind
+
 Question: Who trained your character in using weapons?
-Answer:
+Answer: N/A
 Question: Does your character like using weapons?
-Answer:
+Answer:  N/A
 Question: Do you have any magical items? Staff? Wands?
-Answer:
+Answer: N/A
 Question: Where did you get your magical items?
-Answer:
+Answer: N/A
 Spell Caster.
 
 Question: Can your character cast spells?
-Answer:
+Answer: N/a
 Question: What tradition is your character's magic? Arcane? Primal? Divine? Occult?
-Answer:
+Answer: N/a
 Question: Where does your character's magic come from?
-Answer:
+Answer: N/A
 Question: Who trained your character to use your magic?
-Answer:
+Answer: N/A
 Question: What does your character like to do with your magic?
-Answer:
+Answer: N/A
 Question: What is the highest level spell slot your character has access to?
-Answer:
+Answer: N/A
 Equipment.
 
 Question: Does your character have a backpack?
