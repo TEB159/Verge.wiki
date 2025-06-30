@@ -4,13 +4,28 @@ Question: What is your character's name?
 Answer: Verge Thalorin
 
 Question: What does your character's first name mean?
-Answer: Verge symbolizes the boundary between logic and chaos—fitting for someone who walks the line between calculated investigation and explosive experimentation. It also evokes the idea of being on the “verge” of discovery or danger, reflecting his volatile blend of intellect and risk.
+Answer: 
+Verge is a word with layered meaning, chosen intentionally. It refers to a boundary or edge—often of discovery, madness, or transformation. For Verge Thalorin, it reflects his precarious existence on the verge of obsession, genius, or collapse. It hints at his role as someone who investigates the liminal spaces between science and magic, sanity and lunacy, life and death.
 
 Question: What does your character's last name mean?
-Answer: Thalorin is an old Elven name, loosely meaning “he who peers through the smoke” or “mind that dances with fire.” It reflects a family lineage steeped in experimentation, magical combustion, and alchemical research
+Answer: 
+Thalorin is an Elven name, possibly derived from ancient elvish roots:
+"Thal" meaning deep or hidden, referencing hidden knowledge or buried emotion.
+"Orin" meaning fire or spark, tying into his fireworks technician dedication and alchemical mastery.
+
+Together, Thalorin can be interpreted as "hidden flame" or "deep fire," symbolizing restrained brilliance, smoldering pain, or a slow-burning, relentless pursuit of truth.
 
 Question: Does your character have a title? For example, "Arthur, the Dragon knight of Camelot!"
-Answer: Yes. He is often referred to as “The Ember Scholar”—a name earned from his dangerous work with volatile compounds and his near-obsessive pursuit of arcane fire and forgotten chemical lore.
+Answer: 
+Yes, though most are whispered or unofficial:
+
+The White Ash – A nickname earned from the pale coat and trail of destruction he often leaves behind, usually in flames or scorched remains.
+
+Physician of Ruin – A title given by those who fear his healing as much as his harm; his methods often save lives at disturbing cost.
+
+The Ashen Seeker – Used among academic circles that know of his past breakthroughs and the personal tragedies tied to them.
+
+Investigator Verge – His formal title within official capacities (guilds, city watch, or alchemical orders).
 
 Age.
 
@@ -23,10 +38,21 @@ Question: What year was your character born?
 Answer: 4590 AR
 
 Question: What day is your character's birthday?
-Answer: 8th of Neth (Golarion’s equivalent to November). This month aligns with themes of darkness, endings, and mystery—fitting for an ancient elf wrapped in secrets, scars, and strange science.
+Answer: 
+Birthday: 19th of Kuthona (the month of darkness, cold, and longest night)
+
+Kuthona = December equivalent
+
+The 19th falls shortly before Winter Solstice (Night of the Pale), fitting for someone on the edge of light and dark.
+
+This date suits an elf marked by isolation, intellect, and sorrow.
 
 Question: At what age did the character become an adventurer?
-Answer: 118 years old — Verge began adventuring just two years before the campaign start, after a devastating experiment pushed him to take his investigations into the wider world, chasing forbidden alchemical secrets and unfinished business.
+Answer: Verge began adventuring late by elven standards, as his early years were consumed by obsessive study and research.
+
+Age Began Adventuring: 118 years old
+
+This means he started only 2 years ago, driven by a recent, life-altering revelation or catastrophe—perhaps the death of a subject, the theft of forbidden notes, or a lab experiment gone horribly right.
 
 Class #1.
 
