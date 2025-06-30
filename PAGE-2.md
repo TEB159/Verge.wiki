@@ -1,15 +1,16 @@
 Core.
 
 Question: What is your character's name?
+
 Answer: Verge Thalorin
 
 Question: What does your character's first name mean?
-Answer: 
-Verge is a word with layered meaning, chosen intentionally. It refers to a boundary or edge—often of discovery, madness, or transformation. For Verge Thalorin, it reflects his precarious existence on the verge of obsession, genius, or collapse. It hints at his role as someone who investigates the liminal spaces between science and magic, sanity and lunacy, life and death.
+
+Answer: Verge is a word with layered meaning, chosen intentionally. It refers to a boundary or edge—often of discovery, madness, or transformation. For Verge Thalorin, it reflects his precarious existence on the verge of obsession, genius, or collapse. It hints at his role as someone who investigates the liminal spaces between science and magic, sanity and lunacy, life and death.
 
 Question: What does your character's last name mean?
-Answer: 
-Thalorin is an Elven name, possibly derived from ancient elvish roots:
+
+Answer: Thalorin is an Elven name, possibly derived from ancient elvish roots:
 "Thal" meaning deep or hidden, referencing hidden knowledge or buried emotion.
 "Orin" meaning fire or spark, tying into his fireworks technician dedication and alchemical mastery.
 
