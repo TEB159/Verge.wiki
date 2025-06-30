@@ -18,9 +18,13 @@ Together, Thalorin can be interpreted as "hidden flame" or "deep fire," symboliz
 Question: Does your character have a title? For example, "Arthur, the Dragon knight of Camelot!"
 
 Answer: Yes, though most are whispered or unofficial:
+
 The White Ash – A nickname earned from the pale coat and trail of destruction he often leaves behind, usually in flames or scorched remains.
+
 Physician of Ruin – A title given by those who fear his healing as much as his harm; his methods often save lives at disturbing cost.
+
 The Ashen Seeker – Used among academic circles that know of his past breakthroughs and the personal tragedies tied to them.
+
 Investigator Verge – His formal title within official capacities (guilds, city watch, or alchemical orders).
 
 Age.
@@ -32,19 +36,19 @@ Question: How old is your character?
 Answer: 120 years old
 
 Question: What year was your character born?
+
 Answer: 4590 AR
 
 Question: What day is your character's birthday?
-Answer: 
-Birthday: 19th of Kuthona (the month of darkness, cold, and longest night)
 
+Answer: Birthday: 19th of Kuthona (the month of darkness, cold, and longest night)
 Kuthona = December equivalent
 
 The 19th falls shortly before Winter Solstice (Night of the Pale), fitting for someone on the edge of light and dark.
-
 This date suits an elf marked by isolation, intellect, and sorrow.
 
 Question: At what age did the character become an adventurer?
+
 Answer: Verge began adventuring late by elven standards, as his early years were consumed by obsessive study and research.
 
 Age Began Adventuring: 118 years old
@@ -54,19 +58,21 @@ This means he started only 2 years ago, driven by a recent, life-altering revela
 Class #1.
 
 Question: What is your character's class?
+
 Answer:  Investigator
 Methodology: Empiricism
 — Verge relies on cold logic, forensic analysis, alchemical tools, and relentless observation. He dissects truth like a surgeon—precise, emotionless… until it's personal.
 
 Question: Does your character enjoy their class?
-Answer: No.
-Need it? Absolutely.
+
+Answer: No. Need it? Absolutely.
 
 Verge treats his investigative work as a compulsion—a duty driven by guilt, obsession, and a desire to understand rather than heal. The work gives him clarity and control in a world that once spiraled into chaos. He takes no pleasure in suffering, but sees solving mysteries, analyzing corpses, or reconstructing tragedies as sacred acts of redemption.
 
 So while he may not “enjoy” it in the joyful sense… it is his only anchor.
 
 Question: How did your character become their class?
+
 Answer: Verge was once an alchemical researcher working deep within an elven medical enclave, developing volatile mixtures to accelerate healing and regeneration. But a catastrophic failure—perhaps involving a test subject or loved one—left him disfigured and emotionally shattered.
 
 He abandoned pure alchemy to pursue answers: What went wrong? Why did it happen? What secrets did his mentors hide? The path of the Investigator allowed him to turn that trauma into method—analyzing clues, tracking corruption, and dissecting cause and effect like a living autopsy.
@@ -74,6 +80,7 @@ He abandoned pure alchemy to pursue answers: What went wrong? Why did it happen?
 His obsession with finding truth, no matter the cost, naturally evolved into empiricist investigation.
 
 Question: Who trained your character in their class?
+
 Answer: He had no formal instructor—his training was self-forged, honed through loss and necessity. However, a few figures left their mark:
 
 Elarian Siltvein, a cold, calculating elven forensic examiner who introduced Verge to anatomical deduction and corpse-reading. Verge later surpassed and openly rejected his methods as inhumane.
