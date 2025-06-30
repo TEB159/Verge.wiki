@@ -13,19 +13,14 @@ Question: What does your character's last name mean?
 Answer: Thalorin is an Elven name, possibly derived from ancient elvish roots:
 "Thal" meaning deep or hidden, referencing hidden knowledge or buried emotion.
 "Orin" meaning fire or spark, tying into his fireworks technician dedication and alchemical mastery.
-
 Together, Thalorin can be interpreted as "hidden flame" or "deep fire," symbolizing restrained brilliance, smoldering pain, or a slow-burning, relentless pursuit of truth.
 
 Question: Does your character have a title? For example, "Arthur, the Dragon knight of Camelot!"
-Answer: 
-Yes, though most are whispered or unofficial:
 
+Answer: Yes, though most are whispered or unofficial:
 The White Ash – A nickname earned from the pale coat and trail of destruction he often leaves behind, usually in flames or scorched remains.
-
 Physician of Ruin – A title given by those who fear his healing as much as his harm; his methods often save lives at disturbing cost.
-
 The Ashen Seeker – Used among academic circles that know of his past breakthroughs and the personal tragedies tied to them.
-
 Investigator Verge – His formal title within official capacities (guilds, city watch, or alchemical orders).
 
 Age.
@@ -33,6 +28,7 @@ Age.
 For help on days, months and years of the world, click the following link = [PW~Golarion-Lore-The-Spoiler-Free-Version.md](https://github.com/LewisIsWorking/PathWarsWiki/blob/master/Writerside/topics/Info/PW~Golarion-Lore-The-Spoiler-Free-Version.md).
 
 Question: How old is your character?
+
 Answer: 120 years old
 
 Question: What year was your character born?
