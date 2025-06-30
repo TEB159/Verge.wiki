@@ -57,15 +57,33 @@ This means he started only 2 years ago, driven by a recent, life-altering revela
 Class #1.
 
 Question: What is your character's class?
-Answer: Investigator
+Answer:  Investigator
+Methodology: Empiricism
+— Verge relies on cold logic, forensic analysis, alchemical tools, and relentless observation. He dissects truth like a surgeon—precise, emotionless… until it's personal.
 
 Question: Does your character enjoy their class?
-Answer: Yes, Verge takes deep pride in the Investigator’s path. He thrives on the challenge of solving problems that others deem impossible. For him, every riddle is a ritual, every clue a sacred truth buried in the chaos of the world.
+Answer: No.
+Need it? Absolutely.
+
+Verge treats his investigative work as a compulsion—a duty driven by guilt, obsession, and a desire to understand rather than heal. The work gives him clarity and control in a world that once spiraled into chaos. He takes no pleasure in suffering, but sees solving mysteries, analyzing corpses, or reconstructing tragedies as sacred acts of redemption.
+
+So while he may not “enjoy” it in the joyful sense… it is his only anchor.
 
 Question: How did your character become their class?
-Answer:
+Answer: Verge was once an alchemical researcher working deep within an elven medical enclave, developing volatile mixtures to accelerate healing and regeneration. But a catastrophic failure—perhaps involving a test subject or loved one—left him disfigured and emotionally shattered.
+
+He abandoned pure alchemy to pursue answers: What went wrong? Why did it happen? What secrets did his mentors hide? The path of the Investigator allowed him to turn that trauma into method—analyzing clues, tracking corruption, and dissecting cause and effect like a living autopsy.
+
+His obsession with finding truth, no matter the cost, naturally evolved into empiricist investigation.
+
 Question: Who trained your character in their class?
-Answer:
+Answer: He had no formal instructor—his training was self-forged, honed through loss and necessity. However, a few figures left their mark:
+
+Elarian Siltvein, a cold, calculating elven forensic examiner who introduced Verge to anatomical deduction and corpse-reading. Verge later surpassed and openly rejected his methods as inhumane.
+
+The Inquest of Ildareth, a secretive elven think-tank dedicated to logical problem-solving through cold empiricism. Verge devoured their rejected case files and rogue theories, piecing together their failures to create his own refined process.
+
+His own shattered journals, scribbled during his breakdown, became manuals—he now treats them as scripture.
 Class #2. (If using dual class) Normally dual class is gained during a session via a powerful artefact or a given boon. You should write your character assuming they do not have their 2nd class yet as they will not start playing with it.
 
 Question: What will/is your character's 2nd class be?
