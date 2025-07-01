@@ -225,101 +225,282 @@ Love.
 
 Question: What is your character's sexuality?
 
-Answer:
+Answer: Straight — Verge experiences attraction toward women, though rarely and with deep internal conflict. His emotional repression, trauma, and obsessive mind often override or suppress desire entirely.
 
 Question: What is your character's marital status?
 
-Answer:
+Answer: Single — Intentionally so. Verge avoids intimacy not out of fear, but because he believes closeness is dangerous—for both parties. Love, in his eyes, is a variable he cannot control.
 
 Question: Does your character have kids?
 
-Answer:
+Answer: No. He has never fathered children, nor has he ever been part of a relationship close enough to result in one.
 
 Question: Does your character want kids?
 
-Answer:
+Answer: No. He believes his legacy is intellectual, not biological. He fears passing down whatever damage or darkness he carries within him. Creating life would be an act of arrogance he cannot justify
 
 Question: Is your character in love?
 
-Answer:
+Answer: No.
+His heart is scarred in the same way his body is—closed off, guarded, and focused entirely on his grim purpose. Even fleeting affection is analyzed, dissected, and discarded.
 
 Question: Has your character ever been in love?
 
-Answer:
+Answer: No.
+Verge has felt fascination, admiration, even fleeting tenderness—but never allowed himself to fall into genuine love. Part of him wonders if he’s even capable of it anymore… or if the chance was stolen from him long ago by the experiments and traumas he can’t fully remember.
 
 The Mind | Thoughts and Feelings.
 
 Question: What is your character's alignment?
 
-Answer:
+Answer: Neutral (bordering on Neutral Good)
+
+Verge is driven not by laws, chaos, or divine decree, but by truth and personal ethics. He follows reason, data, and observation. He helps others when it aligns with his investigative purpose—but is willing to break rules, laws, and even taboos to uncover the truth or stop suffering at its root.
+
+He avoids cruelty, but he’s not afraid to get his hands dirty.
+
+If the law hides the truth, he breaks it.
+If kindness impedes the solution, he sets it aside.
+But if a life can be saved—he saves it.
 
 Question: What is your character's moral code?
 
-Answer:
+Answer: Verge operates under a self-made, brutal, and clinical moral code:
+
+1. Truth above comfort. Lies—even kind ones—are rot.
+
+
+2. Suffering must be understood to be ended. Study pain; do not turn away.
+
+
+3. No knowledge is forbidden. Only what one does with it.
+
+
+4. No life is disposable. But no life is above examination.
+
+
+5. Redemption is real, but not free. You must earn it in blood, failure, and truth.
+
+
+
+He views morality like surgery: sometimes brutal cuts must be made to heal deeper wounds.
 
 Question: Does your character have goals?
 
-Answer:
+Answer: Yes—Verge’s life is defined by his goals, both personal and professional:
+
+Short-Term Goals:
+
+Uncover the full truth behind the Telveth Enclave disaster that left him scarred.
+
+Track and neutralize rogue alchemists or investigators abusing forbidden knowledge.
+
+Reconstruct his missing memories—possibly altered by his own parents or mentors.
+
+
+Long-Term Goals:
+
+Create a perfect method of forensic alchemy to reveal any truth, anywhere, no matter how buried.
+
+Prevent the misuse of alchemy and psychic surgery through knowledge, not control.
+
+Discover whether consciousness itself can be recorded and restored—perhaps as a way to undo past losses or preserve fragile genius.
 
 Question: Does your character follow a God?
 
-Answer:
+Answer: No.
+Verge is secular, bordering on anti-theistic. He believes gods are powerful entities, but not infallible or morally superior. He’s seen too many tragedies justified by divine will to place his trust in one.
+
+He respects those who find purpose through faith, but he trusts logic, science, and observation far more than prayer.
 
 Question: What God (if any) does your character follow?
 
-Answer:
+Answer: None
 
 Question: What are your character's personal beliefs?
 
-Answer:
+Answer: Verge’s worldview is shaped by logic, scars, and sorrow. He believes:
+
+Everything has a reason — Every murder, every disaster, every madness—there is always a cause. His life is devoted to uncovering it.
+
+Emotion without discipline is dangerous — Passion, grief, and fear cloud judgment. He believes feelings must be studied, not surrendered to.
+
+Ignorance is the true evil — Not chaos, not evil gods, not monsters. It's ignorance that breeds tragedy.
+
+You cannot fix the world, but you can document the rot — He doesn’t try to change fate, but he refuses to let it go unexamined.
+
+People lie. Scars don’t. — He trusts physical evidence, chemical residue, and behavioral patterns more than anyone’s words.
 
 Question: Does your character have any personality quirks?
 
-Answer:
+Answer: Yes. Verge’s trauma and investigative habits manifest in subtle, often unsettling ways:
+
+Records everything — He constantly scribbles in pocket journals. Case notes, anatomical sketches, emotionally detached observations. Even casual conversations get logged.
+
+Talks to himself — Not in full dialogue, but in short, clinical phrases: “Contamination. Residue. Repeat the sequence.”
+
+Stares too long — He’ll fixate on injuries, behavior, or lies with surgical coldness, often making others uncomfortable.
+
+Smells chemicals — He instinctively lifts vials, cloth, or bodies to his nose—not out of habit, but from training. He even does this with food or flowers.
+
+Hates unwashed hands — He’ll clean or glove his own multiple times a day, even when not working.
+
+Doesn’t blink when emotionally stressed — The more disturbed or triggered he gets, the calmer and stiller he becomes. It's unnerving.
 
 Question: Are they anti-social?
 
-Answer:
+Answer: Yes—but not entirely.
+
+Verge is socially distant, not because he hates people, but because he doesn’t trust easy connection. He keeps others at arm’s length for two reasons:
+
+1. He’s afraid of hurting them or being hurt.
+
+
+2. He’s constantly analyzing them like subjects.
+
+
+
+He can function in social settings, even charm when necessary, but it's usually strategic. He’s more comfortable with corpses, lab equipment, or observation notes than with small talk or camaraderie.
 
 Question: Are they Arrogant?
 
-Answer:
+Answer: No—but he’s perceived that way.
+
+Verge is intensely self-assured in his methods and intellect. He rarely doubts his logic, and he doesn’t soften truths to spare feelings. To others, this can come across as arrogance, but he’s not boastful. In fact, he often doubts his morality—just not his deduction.
+
+He knows he’s intelligent. He also knows that intelligence has cost him everything.
 
 Question: Are they Optimistic?
 
-Answer:
+Answer: Absolutely not.
+Verge is a pessimist—or more accurately, a realist pushed to the edge of cynicism. He doesn't believe things get better on their own.
+
+He expects the worst from people and systems and is rarely surprised by betrayal, decay, or tragedy.
+That said, a small, buried part of him hopes he’s wrong—and that sliver is what keeps him going.
 
 Question: Are They Paranoid?
 
-Answer:
+Answer: Yes—but it’s earned.
+
+Verge has seen how quickly people can lie, how mentors betray students, how institutions collapse from within. He is constantly evaluating risk, checking for inconsistencies, and preparing for betrayal.
+
+It’s not wild or conspiratorial paranoia—it’s methodical, controlled vigilance. But it still isolates him.
+
+He sleeps lightly, locks his journals, and rarely shows his full hand—because he knows someone is always watching, or worse… remembering what he forgot.
 
 Question: Why does your character adventure?
 
-Answer:
+Answer: Verge does not adventure for gold, glory, or wanderlust.
+
+He adventures to uncover buried truths, dismantle hidden dangers, and investigate the rot beneath civilization’s surface. Each case, corpse, or catastrophe he encounters is another piece of a larger mystery—one that may tie back to his lost memories, his parents’ secrets, or the disaster that ruined the Telveth Enclave.
+
+Every broken system he exposes or dangerous formula he neutralizes is a step toward preventing what happened to him from happening to someone else.
+
+> He doesn't see the world as a battlefield. He sees it as a crime scene.
 
 Question: How does your character view his/her role as an adventurer?
 
-Answer:
+Answer: Verge doesn’t call himself an “adventurer.” That word implies romance and bravado, which he despises. Instead, he sees himself as:
+
+A forensic surgeon on a dying world.
+
+A witness to the truths others are too afraid to face.
+
+A scalpel, not a sword—meant to cut with precision, not destroy blindly.
+
+
+To Verge, his role is to observe, understand, and surgically intervene when necessary. If monsters must be fought, fine. If allies need healing, so be it. But everything is in service to the deeper truth beneath the surface.
 
 Question: How does your character get along with others?
 
-Answer:
+Answer: Cautiously, clinically, and often awkwardly.
+
+Verge tends to be:
+
+Distant — Keeps people at arm’s length emotionally.
+
+Blunt — Tells people the truth, whether they want it or not.
+
+Efficient — Prefers action and evidence over debate or posturing.
+
+Loyal—but only when trust is earned — If someone proves themselves reliable and doesn’t lie to him, Verge will risk his life for them—quietly and without hesitation.
+
+
+That said, he does not handle warmth or emotional vulnerability well. If someone shows him kindness, he often responds with uncomfortable silence, mild confusion, or a deflection into cold analysis.
+
+Verge works well in a team, as long as:
+
+He’s respected for his skill.
+
+His boundaries are honored.
+
+And no one tries to force him into emotional openness
 
 Question: Is there anything that your character hates?
 
-Answer:
+Answer: Deeply:
+
+Willful ignorance — People who refuse to learn or understand infuriate him more than murderers.
+
+Mindless optimism — “Everything happens for a reason” enrages him. To Verge, everything happens for a cause, and pretending otherwise is cowardice.
+
+Hypocrisy in healers — Clerics, physicians, or alchemists who hide behind virtue while doing harm.
+
+Senseless cruelty — He’s not above using pain, but cruelty for cruelty’s sake? That breaks his code.
+
+
+And on a smaller note:
+
+Syrupy perfume, overly strong scents—they cloud his perception.
+
+Fleshwarped creations—they remind him of what alchemy should never become.
 
 Question: Is there anything that your character fears?
 
-Answer:
+Answer: Yes—though he’d never admit it out loud.
+
+Losing his mind — After years of psychic tampering, experimentation, and trauma, Verge fears he is slowly unraveling. Every time he forgets a name or misreads a detail, he wonders: Was that me… or something broken?
+
+Becoming like his mentors — Cold. Detached. Sacrificing lives for theory. He walks that edge every day and fears he may already be over it.
+
+Love — Not because he’s unfeeling, but because he knows it makes him vulnerable. He fears not being able to protect someone—again.
+
+Magic he cannot explain — Not because it’s arcane, but because it defies evidence. Verge relies on patterns, and true randomness or divine will is his worst-case scenario.
+
+Finding out his parents were right. That everything he is—the trauma, the scars, the cold detachment—was intentional.
 
 Question: What sin does your character align with closest? Greed, Pride, Lust, Envy, Gluttony, Wrath or Sloth?
 
-Answer:
+Answer: Pride.
+
+But not pride in beauty or fame—intellectual pride.
+Verge believes in his own mind above all else. He trusts logic, deduction, and his methodology more than the gods, governments, or even his companions.
+
+He does not boast, but his pride is more dangerous because it’s quiet, rationalized. He tells himself:
+
+> “I’m the only one who sees clearly. If I don’t act, no one will.”
+
+This has led him to:
+
+Overstep moral lines in the name of "truth."
+
+Disregard others’ opinions when they contradict his logic.
+
+View emotion and spirituality as flaws or indulgences.
+
+
+His greatest flaw isn't cruelty—it’s certainty.
 
 Question: What apocalypse would your character most likely cause: War, Famine, Pestilence or Death?
 
-Answer:
+Answer: Pestilence.
+
+Verge would never intend to bring ruin—but through his relentless pursuit of forbidden knowledge or a desperate experiment to understand life, memory, or consciousness, he could unleash something virulent—a disease of the mind, a soul-corrupting alchemical agent, or a truth so unbearable it shatters minds.
+
+It would not be a plague of the body alone.
+It would be something more insidious—something that rots reason, like a cognitive virus or forensic toxin that erodes memory, morality, or identity.
+
+> “I only wanted to understand… I didn’t mean to let it out.”
 
 The Body | Biological Appearance.
 
