@@ -88,144 +88,269 @@ Elarian Siltvein, a cold, calculating elven forensic examiner who introduced Ver
 The Inquest of Ildareth, a secretive elven think-tank dedicated to logical problem-solving through cold empiricism. Verge devoured their rejected case files and rogue theories, piecing together their failures to create his own refined process.
 
 His own shattered journals, scribbled during his breakdown, became manuals—he now treats them as scripture.
+
 Class #2. (If using dual class) Normally dual class is gained during a session via a powerful artefact or a given boon. You should write your character assuming they do not have their 2nd class yet as they will not start playing with it.
 
 Question: What will/is your character's 2nd class be?
+
 Answer:
+
 Question: Does/Will your character enjoy their 2nd class?
+
 Answer:
+
 Race
 
 Question: What is your character's Race?
+
 Answer:
+
 Question: What is your character's Sub-Race?
+
 Answer:
+
 Question: Has your character met other members of their race?
+
 Answer:
+
 Question: Does your character like your race?
+
 Answer:
+
 Question: Does your character like any races in particular? Why?
+
 Answer:
+
 Question: Does your character hate any races in particular? Why?
+
 Answer:
+
 Parents and Family.
 
 Question: Where was your character born?
+
 Answer:
+
 Question: Where were you raised?
+
 Answer:
+
 Question: Who raised your characters?
+
 Answer:
+
 Question: Who are your parents?
+
 Answer:
+
 Question: What are your parents' names?
+
 Answer:
+
 Question: Are your parents alive?
+
 Answer:
+
 Question: What did your parents do for a living?
+
 Answer:
+
 Question: Do you have any other family or friends?
+
 Answer:
+
 Love.
 
 Question: What is your character's sexuality?
+
 Answer:
+
 Question: What is your character's marital status?
+
 Answer:
+
 Question: Does your character have kids?
+
 Answer:
+
 Question: Does your character want kids?
+
 Answer:
+
 Question: Is your character in love?
+
 Answer:
+
 Question: Has your character ever been in love?
+
 Answer:
+
 The Mind | Thoughts and Feelings.
 
 Question: What is your character's alignment?
+
 Answer:
+
 Question: What is your character's moral code?
+
 Answer:
+
 Question: Does your character have goals?
+
 Answer:
+
 Question: Does your character follow a God?
+
 Answer:
+
 Question: What God (if any) does your character follow?
+
 Answer:
+
 Question: What are your character's personal beliefs?
+
 Answer:
+
 Question: Does your character have any personality quirks?
+
 Answer:
+
 Question: Are they anti-social?
+
 Answer:
+
 Question: Are they Arrogant?
+
 Answer:
+
 Question: Are they Optimistic?
+
 Answer:
+
 Question: Are They Paranoid?
+
 Answer:
+
 Question: Why does your character adventure?
+
 Answer:
+
 Question: How does your character view his/her role as an adventurer?
+
 Answer:
+
 Question: How does your character get along with others?
+
 Answer:
+
 Question: Is there anything that your character hates?
+
 Answer:
+
 Question: Is there anything that your character fears?
+
 Answer:
+
 Question: What sin does your character align with closest? Greed, Pride, Lust, Envy, Gluttony, Wrath or Sloth?
+
 Answer:
+
 Question: What apocalypse would your character most likely cause: War, Famine, Pestilence or Death?
+
 Answer:
+
 The Body | Biological Appearance.
 
 Question: What does your character look like?
+
 Answer:
+
 Question: Gender?
+
 Answer:
+
 Question: Height?
+
 Answer:
+
 Question: Weight?
+
 Answer:
+
 Question: Skin colour?
+
 Answer:
+
 Question: Eye colour?
+
 Answer:
+
 Question: Hair colour?
+
 Answer:
+
 Question: Hair length?
+
 Answer:
+
 Question: Hairstyle?
+
 Answer:
+
 Question: Physique and body shape?
+
 Answer:
+
 Question: What additional attributes would be noticed upon meeting the character?
+
 Answer:
+
 Question: How do they Speak?
+
 Answer:
+
 Question: What are their Mannerisms?
+
 Answer:
+
 Question: Does your character have any distinguishing marks?
+
 Answer:
+
 Question: Do they have birthmarks?
+
 Answer:
+
 Question: Do they have Scars?
+
 Answer:
+
 Question: Do they have Deformities?
+
 Answer:
+
 Question: Is your character attractive?
+
 Answer:
+
 Question: Whatever is applicable: Cock Size? Breast Size? Cock Size = 2d6 for inches. 1d10 for decimal place. If you roll 7 and 5, you get a 7.5-inch dick.
+
 Answer:
+
 Question: Any aspects of your character that are unusual?
+
 Answer:
+
 Weapons.
 
 Question: What kind of weapons does your character fight with?
+
 Answer:
+
 Question: What does your character's weapon look like?
+
 Answer:
+
 Question: Who made your character's weapon?
 Answer:
 Question: Who added the runes to your character's weapons?
