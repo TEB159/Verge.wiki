@@ -93,72 +93,134 @@ Class #2. (If using dual class) Normally dual class is gained during a session v
 
 Question: What will/is your character's 2nd class be?
 
-Answer:
+Answer: Alchemist
 
 Question: Does/Will your character enjoy their 2nd class?
 
-Answer:
+Answer: Not in the traditional sense. Alchemy is both his gift and his curse.
+He once believed it would change the world—for good. But now he sees it as a dangerous tool that must be wielded with meticulous precision. He respects the alchemical arts, but views them with deep suspicion. Every potion is a temptation. Every formula is a memory.
+He uses alchemy like a surgeon uses a scalpel: carefully, coldly, and only when necessary.
 
 Race
 
 Question: What is your character's Race?
 
-Answer:
+Answer: Elf
 
 Question: What is your character's Sub-Race?
 
-Answer:
+Answer: Ancient Elf
 
 Question: Has your character met other members of their race?
 
-Answer:
+Answer: Yes, extensively.
+As an ancient elf, Verge was born and raised within an elven society—likely in a secluded, knowledge-focused enclave known for medicine, arcane experimentation, or both. He spent decades surrounded by other elves: scholars, physicians, alchemists, and thinkers. Some were mentors. Some were rivals. Some are now dead—or worse, missing, due to the consequences of their collective work.
+
+He has also encountered other elves while traveling: aloof diplomats, xenophobic wood elves, or cold technomancers. While he is one of them, he is also alienated from them.
 
 Question: Does your character like your race?
 
-Answer:
+Answer: Not especially.
+
+Verge has grown disillusioned with his people. He sees elven society as stagnant, self-congratulatory, and often paralyzed by its own perfectionism. Their slow decision-making and obsession with aesthetics repulse him now. He believes it was that very arrogance that led to the disaster that scarred him—elves too proud to admit they were wrong.
+
+He doesn't hate them, but views them with cool detachment, rarely identifying with their traditions anymore.
 
 Question: Does your character like any races in particular? Why?
 
-Answer:
+Answer: Yes, though he’d never say so aloud:
+
+Humans – Their urgency and emotional rawness intrigue him. He sees in them the passion and recklessness he once lacked. Many of his current allies or informants are human. He learns from their short-lived brilliance.
+
+Dwarves – Their precision, discipline, and craftsmanship resonate with his alchemical sensibilities. He has a quiet respect for their resilience and how they handle grief and honor—often better than elves.
+
+Gnomes – He finds them frustratingly chaotic, but he secretly admires their creativity and sheer disregard for tradition. Their approach to innovation feels closer to what alchemy should be.
 
 Question: Does your character hate any races in particular? Why?
 
-Answer:
+Answer: He doesn’t hate any race by default, but he has deep distrust or discomfort around:
+
+Elves in positions of unchecked power – He sees them as reminders of the institutions that failed him.
+
+Fiend-tainted ancestries (Tieflings, cambions, etc.) – Not hatred, but unease. His past experiments may have involved planar energies or corruption, so seeing those touched by infernal blood puts him on edge.
+
+Creatures that defy natural law (ghouls, fleshwarped, undead) – His investigative work has shown him the line between life and death must be respected. Anything that blurs it too far is met with clinical hostility.
 
 Parents and Family.
 
 Question: Where was your character born?
 
-Answer:
+Answer: Born in: Telveth Enclave — a hidden, high-altitude elven settlement nestled in the shattered cliffs of the Verduran Forest’s western rim (in modern-day Taldor).
+
+Telveth was a reclusive medical and magical research commune, focused on healing, longevity, and mental clarity. Its members were perfectionist scholars, and Verge was born into the cold brilliance of their halls.
 
 Question: Where were you raised?
 
-Answer:
+Answer: Raised in: Telveth Enclave, entirely.
+
+He spent his first century inside those halls—within white marble towers and sterile labs filled with soft candlelight, quiet rituals, and gentle cruelty masked as “discipline.” His world was observation, alchemical theory, anatomy scrolls, and emotional suppression.
+He never saw the outside world until long after the disaster that scarred him.
 
 Question: Who raised your characters?
 
-Answer:
+Answer: Raised by: A collective of scholars, not parents in the traditional sense. Verge was treated as a prodigy, passed between mentors and instructors like a prized project. Emotional bonds were considered distractions.
+
+Archmistress Virellen — A surgeon-educator who treated Verge more as a tool than a student. She praised results, punished emotion.
+
+Alchemist Tharellis — A cold, alchemy-obsessed mentor who encouraged Verge’s risk-taking in formula design. Disappeared under mysterious circumstances after an accident in their lab—one Verge never speaks of.
+
+Archivist Dathinor — The closest thing to a father-figure, though even he remained distant. Gave Verge his first journal and taught him the value of recording everything. Later deemed Verge “unstable” and requested his exile.
 
 Question: Who are your parents?
 
-Answer:
+Answer: Verge knows their names—but not their faces. He was told early on that his parents had "donated" him to the Enclave's research program at birth, seeing more promise in intellectual legacy than familial connection.
+
+Mother: Silenira Thalorin – A mind-healer and empath who allegedly couldn’t bond with her son due to emotional projection disorders.
+
+Father: Elandor Vanneth – A runeweaver and scribe whose records were sealed after a major “containment breach” decades ago.
+
+
+Rumor has it that one or both were involved in experimental memory editing or psychic extraction. Verge suspects they may have altered or removed parts of his own memory in infancy—and that the cost of that is written somewhere in the scars on his mind and arms.
 
 Question: What are your parents' names?
 
-Answer:
+Answer: Mother: Silenira Thalorin
+
+Father: Elandor Vanneth
+
+Verge carries his mother’s surname, Thalorin, though it was chosen more for its academic prestige than emotional lineage.
 
 Question: Are your parents alive?
 
-Answer:
+Answer: Uncertain.
+Official records list both parents as "retired to deep meditation", a euphemism often used by elven intellectual enclaves to cover deaths, disappearances, or self-imposed psychic exile.
+
+Verge suspects at least one is still alive, possibly operating under a false identity or buried deep within a hidden research order. He’s never pursued the truth directly—perhaps out of fear of what he might find.
 
 Question: What did your parents do for a living?
 
-Answer:
+Answer: Silenira Thalorin: Mental Empath & Psychic Surgeon
+Silenira was a specialist in emotional regulation, often tasked with performing psychic surgeries on unstable minds—editing memories, suppressing trauma, and severing harmful emotional ties. Cold and brilliant, she viewed attachment as a flaw, including maternal instinct.
+
+Elandor Vanneth: Runeweaver, Record-Keeper, and Forbidden Linguist
+Elandor was obsessed with ancient languages and arcane structures that influenced thought. He designed containment wards and mnemonic sigils, many of which were banned after an incident involving a vault breach and multiple staff disappearances. His personal records are sealed.
+
+Together, they were part of a highly secretive experimental division within Telveth. Their work may have laid the groundwork for the mental fractures Verge now studies in others—and suffers from himself.
 
 Question: Do you have any other family or friends?
 
-Answer:
+Answer: 
 
+Family:
+None close. Elven families often drift apart over decades. Verge might have distant cousins or forgotten siblings within the enclave, but no known bonds remain.
+
+Friends:
+
+Lucen Marr (Human, deceased) – A short-lived human investigator who once worked with Verge in the outer world. Lucen treated Verge as a friend and peer. He died under mysterious circumstances involving a failed ritual—something Verge rarely speaks of.
+
+Faeril Venn (Gnome, alive) – A pyrotechnics engineer and chaos-minded alchemist who once co-developed experimental fireworks with Verge. They occasionally exchange volatile letters and chemical recipes.
+
+Kalthis (Tiefling, status unknown) – A morally gray information broker who once saved Verge’s life. Verge both distrusts and respects them—and may owe them a favor.
 Love.
 
 Question: What is your character's sexuality?
@@ -496,14 +558,14 @@ If you have any other questions about this, please contact me on my telegram.
 Beyond the first level.
 
 Question: Are you higher than level 1? What level?
-Answer:
+Answer: Null
 Question: What year did your character achieve first level in their class?
-Answer:
+Answer: Null
 Question: How long has it been chronological since your character was first level?
-Answer:
+Answer: Null
 Question: What has your character been doing since they started adventuring (aka first level)?
-Answer:
+Answer: Null
 Question: How did you achieve each level? Aka what did you kill to level up?
-Answer:
+Answer: Null
 Question: How long did each level take to achieve?
-Answer:
+Answer: Null
