@@ -506,7 +506,7 @@ The Body | Biological Appearance.
 
 Question: What does your character look like?
 
-Answer:
+Answer: 
 
 Question: Gender?
 
