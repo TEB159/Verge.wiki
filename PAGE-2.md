@@ -506,7 +506,19 @@ The Body | Biological Appearance.
 
 Question: What does your character look like?
 
-Answer: 
+Answer: A tall, lean man moves through shadow like a scalpel through flesh—deliberate, quiet, unnerving.
+
+He wears a long, tattered white lab coat, its once-pristine fabric stained with the dried rust of old blood and chemical burns. The hem flutters in uneven threads, frayed by fire and time. His sleeves are rolled to the elbow, revealing scarred forearms—etched with jagged lines and surgical patterns that speak of experiments gone wrong… or of self-inflicted punishment. A thick leather strap is buckled around his left arm, tight and worn, its purpose unclear—restraint? Reminder?
+
+Beneath the coat, he’s dressed with unsettling precision: a crisp, slate-gray dress shirt, buttoned to the throat; black trousers, form-fitting and marked by utilitarian straps at the thigh and waist; and pointed black shoes, polished but scuffed. Crimson socks peek subtly above the heel—perhaps a silent nod to blood spilled, or a ritual quirk of habit.
+
+His face is sharp and pale, the color of frostbitten porcelain. A web of scar tissue runs down the left side of his face and neck, as if clawed or burned in layered stages. His expression is usually neutral—too neutral—until his crimson eye sharpens like a blade.
+
+His hair is long and icy blue, cascading in wild, tangled strands that partly obscure his face. Unkempt, but beautiful in its own cold way—like shattered glass caught in moonlight. From one ear dangles a blue crystal earring, jagged and clean, flashing faintly with alchemical energy.
+
+Sometimes, he wears a black blindfold, embroidered with cryptic runes that faintly pulse with occult significance. When worn, it hides both eyes completely—but his composure, posture, and voice remain as exact as ever, suggesting he’s seeing something else entirely.
+
+His hands are always gloved in black—not out of vanity, but necessity. What lies beneath the gloves is something only he knows… and few should see.
 
 Question: Gender?
 
