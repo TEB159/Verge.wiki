@@ -175,8 +175,8 @@ Question: Do they have Deformities?
 Answer:
 Question: Is your character attractive?
 Answer:
-Question: Whatever is applicable: Cock Size? Breast Size? Cock Size = 2d6 for inches. 1d10 for decimal place. If you roll 7 and 5, you get a 7.5-inch dick.
-Answer:
+Question: Whatever is applicable: Cock Size?
+Answer: 8.5
 Question: Any aspects of your character that are unusual?
 Answer:
 Weapons.
